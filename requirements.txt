@@ -1,0 +1,4 @@
+chess
+mss
+numpy
+opencv-python
